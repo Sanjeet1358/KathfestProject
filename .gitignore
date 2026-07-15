@@ -1,0 +1,10 @@
+fest_project/
+models/
+data/
+logs/
+plots/
+*.npy
+*.pt
+*.h5
+__pycache__/
+*.pyc
